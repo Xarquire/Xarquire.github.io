@@ -314,10 +314,11 @@ section { padding-block: 92px; }
 @media (max-width: 860px) { .ftext { grid-template-columns: 1fr; } .shots-2 { grid-template-columns: 1fr; } }
 
 /* telefon ekranları */
-.garson-masa { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; align-items: center; margin-top: 56px; }
+.garson-masa { display: grid; grid-template-columns: 1fr 1.5fr; gap: 28px 48px; align-items: center; margin-top: 56px; }
 .garson-masa ul { margin: 14px 0 0; padding-left: 20px; color: var(--muted); }
 .garson-masa li { margin: 6px 0; }
-.garson-masa .ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.garson-masa .ikili { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 520px) { .garson-masa .ikili { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; margin-inline: -16px; padding-inline: 16px; } .garson-masa .ikili .shot { flex: 0 0 72%; scroll-snap-align: center; } }
 @media (max-width: 860px) { .garson-masa { grid-template-columns: 1fr; margin-top: 40px; } }
 .table-qr { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; align-items: center; margin-top: 56px; }
 .table-qr ul { margin: 14px 0 0; padding-left: 20px; color: var(--muted); }
@@ -651,11 +652,13 @@ footer .credits a { color: inherit; }
             <li>Dolu, boş ve rezerve masalar renkle ayrılır; salon ve bahçe gibi bölgelere göre süzülür</li>
             <li>Her masada tutar, açık kalma süresi, mutfakta bekleyen ve hazır olan ürünler görünür</li>
             <li>Masaya dokununca adisyon açılır: sipariş eklenir, hazırlar teslim edilir, hesap kasaya bildirilir</li>
+            <li>Müşteri yer değiştirince masa telefondan taşınır; dolu masaya taşınırsa iki hesap birleşir</li>
           </ul>
         </div>
         <div class="ikili">
           <figure class="shot phone"><a href="img/garson-masalar.webp" data-lb><picture><source srcset="img/garson-masalar.webp" type="image/webp"><img src="img/garson-masalar.png" alt="Garsonun telefonunda masalar ekranı: dolu, boş ve rezerve masalar, tutarlar ve hesap istiyor uyarısı" width="780" height="1688" loading="lazy"></picture></a><figcaption>Garson · Masalar</figcaption></figure>
           <figure class="shot phone"><a href="img/garson-masa.webp" data-lb><picture><source srcset="img/garson-masa.webp" type="image/webp"><img src="img/garson-masa.png" alt="Garsonun telefonunda Masa 1 adisyonu: sipariş ekle, hazırları teslim et ve ürünlerin mutfak durumu" width="780" height="1688" loading="lazy"></picture></a><figcaption>Garson · Masa adisyonu</figcaption></figure>
+          <figure class="shot phone"><a href="img/garson-masa-tasi.webp" data-lb><picture><source srcset="img/garson-masa-tasi.webp" type="image/webp"><img src="img/garson-masa-tasi.png" alt="Garsonun telefonunda masa taşıma: hedef masa seçimi, dolu masalar renkli kenarla işaretli" width="780" height="1689" loading="lazy"></picture></a><figcaption>Garson · Masa taşıma</figcaption></figure>
         </div>
       </div>
       <div class="table-qr">
