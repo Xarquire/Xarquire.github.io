@@ -385,10 +385,11 @@ section { padding-block: 92px; }
 @media (max-width: 900px) { .req { grid-template-columns: 1fr; } }
 
 /* fiyat */
-.diger-urun { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.diger-urun { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
 .diger-urun a { display: grid; gap: 4px; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
 .diger-urun a:hover { border-color: var(--amber); }
 .diger-urun span { color: var(--muted); font-size: .9rem; }
+@media (max-width: 1000px) { .diger-urun { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .diger-urun { grid-template-columns: 1fr; } }
 .pricing { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: stretch; }
 .plan { border: 1px solid var(--line); border-radius: 16px; padding: 30px; display: grid; gap: 16px; align-content: start; background: #fff; position: relative; box-shadow: var(--shadow); }
@@ -801,7 +802,8 @@ footer .credits a { color: inherit; }
         </div>
       </div>
       <div class="diger-urun">
-        <a href="cozumler/#bulut-qr-menu"><span>Adisyonsuz, yalnızca QR menü</span><b>Bulut QR menü · 5.000 TL / yıl</b></a>
+        <a href="cozumler/#bulut-qr-menu"><span>Yalnızca QR menü, başlangıç seviyesi</span><b>QR Menü Başlangıç · Ücretsiz</b></a>
+        <a href="cozumler/#bulut-qr-menu"><span>Ek özellikli bulut QR menü</span><b>QR Menü Plus · 5.000 TL / yıl</b></a>
         <a href="urunler/#masa-karti"><span>Telefonu yaklaştır ya da okut</span><b>NFC-QR masa kartı · 250 TL / adet</b></a>
         <a href="urunler/"><span>Tüm ürünler ve fiyatlar</span><b>Ürünler sayfası →</b></a>
       </div>
